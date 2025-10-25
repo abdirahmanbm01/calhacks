@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PROJECT_NAME Extension Preview</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        h1 { color: #6366f1; }
+        .preview-section {
+            background: white;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .component {
+            margin: 30px 0;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        h2 { color: #111; margin-top: 0; }
+        h3 { color: #6366f1; }
+        .overlay-demo {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            max-width: 380px;
+        }
+        .recommended-card {
+            margin-top: 16px;
+            padding: 16px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 8px;
+        }
+        .card-name { font-size: 18px; font-weight: 700; }
+        .rate { font-size: 24px; font-weight: 700; }
+        .code-block {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎨 PROJECT_NAME Extension Preview</h1>
+    <p>Visual overview of what the extension looks like and how it works</p>
+
+    <div class="preview-section">
+        <h2>1️⃣ Overlay (Shown on Checkout Pages)</h2>
+        <p>This appears automatically when you're on a checkout page:</p>
+        <div class="overlay-demo">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 16px;">
+                <div style="font-size: 16px; font-weight: 600;">💳 Best Card Recommendation</div>
+                <button style="background: none; border: none; font-size: 24px; cursor: pointer;">×</button>
+            </div>
+            <div style="margin-bottom: 12px; padding: 12px; background: #f8f9fa; border-radius: 8px;">
+                <div style="font-weight: 600;">FoodieExpress</div>
+                <div style="font-size: 18px; font-weight: 700; color: #6366f1;">$31.31</div>
+            </div>
+            <div class="recommended-card">
+                <div class="card-name">American Express Gold Card</div>
+                <div style="font-size: 12px; opacity: 0.9; margin-bottom: 12px;">Amex</div>
+                <div style="display: flex; justify-content: space-between;">
+                    <div>
+                        <span class="rate">6x</span>
+                        <div style="font-size: 12px;">Rewards</div>
+                    </div>
+                    <div style="text-align: right;">
+                        <div style="font-size: 11px; opacity: 0.9;">You'll earn</div>
+                        <div style="font-size: 20px; font-weight: 700;">$1.88</div>
+                    </div>
+                </div>
+                <div style="margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.3); font-size: 12px;">
+                    Base rate: 1.0x | Category bonus (dining): +3.0x | Promo: +2.0x
+                </div>
+            </div>
+            <div style="margin-top: 16px; display: flex; gap: 8px;">
+                <button style="flex: 1; padding: 10px; background: #e5e7eb; border: none; border-radius: 6px; font-weight: 600; cursor: pointer;">See Other Cards</button>
+                <button style="flex: 1; padding: 10px; background: #6366f1; color: white; border: none; border-radius: 6px; font-weight: 600; cursor: pointer;">Got It!</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="preview-section">
+        <h2>2️⃣ Extension Popup (Click Icon in Toolbar)</h2>
+        <div class="component">
+            <h3>Wallet View</h3>
+            <p>Manage your credit cards:</p>
+            <ul>
+                <li>View all cards in your wallet</li>
+                <li>Add cards via "Link Account" (Lava sandbox)</li>
+                <li>Quick-add demo cards for testing</li>
+                <li>Remove cards you don't want to consider</li>
+            </ul>
+            <div style="background: #f9fafb; padding: 15px; border-radius: 8px; margin-top: 10px;">
+                <strong>Example cards:</strong>
+                <div style="margin-top: 10px; padding: 10px; background: white; border-radius: 6px; border: 1px solid #e5e7eb;">
+                    <strong>Chase</strong> Sapphire Reserve • Visa
+                </div>
+                <div style="margin-top: 10px; padding: 10px; background: white; border-radius: 6px; border: 1px solid #e5e7eb;">
+                    <strong>Citi</strong> Double Cash • Mastercard
+                </div>
+            </div>
+        </div>
+
+        <div class="component">
+            <h3>History View</h3>
+            <p>See your past recommendations:</p>
+            <ul>
+                <li>Last 100 recommendations stored locally</li>
+                <li>Merchant, amount, recommended card</li>
+                <li>Expected rewards earned</li>
+                <li>Timestamp for each transaction</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="preview-section">
+        <h2>3️⃣ Options Page (Right-click icon → Options)</h2>
+        <div class="component">
+            <h3>Settings</h3>
+            <ul>
+                <li><strong>Backend Toggle:</strong> Use API or client-side calculations</li>
+                <li><strong>Backend URL:</strong> Configure API endpoint</li>
+                <li><strong>Show Overlay:</strong> Enable/disable automatic display</li>
+                <li><strong>Auto-detect:</strong> Automatically find checkout pages</li>
+            </ul>
+        </div>
+
+        <div class="component">
+            <h3>Card Management</h3>
+            <ul>
+                <li>Enable/disable specific cards</li>
+                <li>View reward rates for each card</li>
+                <li>See category bonuses (dining, travel, etc.)</li>
+                <li>Check annual fees</li>
+            </ul>
+        </div>
+
+        <div class="component">
+            <h3>Privacy & Security</h3>
+            <p>Clear explanation of:</p>
+            <ul>
+                <li>What data is collected (merchant names, amounts)</li>
+                <li>What is NOT collected (card numbers, PII)</li>
+                <li>Where data is stored (locally in browser)</li>
+                <li>Why each permission is needed</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="preview-section">
+        <h2>4️⃣ Demo Scenarios</h2>
+        
+        <div class="component">
+            <h3>Scenario 1: Dining</h3>
+            <div class="code-block">
+Merchant: FoodieExpress (food delivery)
+Amount: $31.31
+Category: dining
+
+Recommendation: American Express Gold Card
+Rate: 6x (1x base + 3x dining + 2x promo)
+Expected Value: $1.88 cashback
+            </div>
+        </div>
+
+        <div class="component">
+            <h3>Scenario 2: Travel</h3>
+            <div class="code-block">
+Merchant: TravelBooking (flights)
+Amount: $1,514.50
+Category: travel
+
+Recommendation: Capital One Venture X
+Rate: 8x (2x base + 3x travel + 3x promo)
+Expected Value: $121.16 rewards
+            </div>
+        </div>
+
+        <div class="component">
+            <h3>Scenario 3: Amazon</h3>
+            <div class="code-block">
+Merchant: Amazon
+Amount: $118.14
+Category: amazon
+
+Recommendation: Chase Sapphire Reserve
+Rate: 6x (1x base + 5x Q1 promo)
+Expected Value: $7.09 rewards
+            </div>
+        </div>
+    </div>
+
+    <div class="preview-section">
+        <h2>🚀 How to Load & Test</h2>
+        <ol>
+            <li><strong>Download extension folder:</strong> /app/extension/dist/</li>
+            <li><strong>Open Chrome:</strong> chrome://extensions/</li>
+            <li><strong>Enable Developer mode</strong> (top-right toggle)</li>
+            <li><strong>Click "Load unpacked"</strong></li>
+            <li><strong>Select the dist folder</strong></li>
+            <li><strong>Open demo files:</strong> /app/demo-sites/*.html</li>
+            <li><strong>Watch overlay appear!</strong> 🎉</li>
+        </ol>
+    </div>
+
+</body>
+</html>
