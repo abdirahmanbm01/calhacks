@@ -68,7 +68,7 @@ rec=$(curl -s -X POST http://localhost:8001/api/recommend \
   -d '{"merchant": "expedia", "amount": 1500.0, "category": "travel"}')
 card=$(echo "$rec" | python3 -c "import sys, json; print(json.load(sys.stdin)['cardName'])" 2>/dev/null || echo "ERROR")
 rate=$(echo "$rec" | python3 -c "import sys, json; print(json.load(sys.stdin)['totalRate'])" 2>/dev/null || echo "0")
-if [[ "$card" == *"Venture"* ]] && (( $(echo "$rate >= 5.0" | bc -l) )); then
+if [[ "$card" == *"Venture"* ]] && [ "$(echo "$rate" | cut -d'.' -f1)" -ge 5 ]; then
     assert_pass "Recommends Capital One Venture X for travel (correct)"
 else
     assert_fail "Recommended $card ($rate x) for travel (expected Venture X with high rate)"
