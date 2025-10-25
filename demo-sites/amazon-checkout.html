@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Checkout</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #eaeded;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 4px;
+    }
+    h1 { color: #111; font-size: 28px; }
+    .order-items {
+      margin: 20px 0;
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 0;
+      border-bottom: 1px solid #ddd;
+    }
+    .order-summary {
+      margin-top: 30px;
+      padding: 20px;
+      background: #f0f2f2;
+      border-radius: 4px;
+      float: right;
+      width: 300px;
+    }
+    .summary-line {
+      display: flex;
+      justify-content: space-between;
+      margin: 12px 0;
+    }
+    .order-total {
+      font-size: 22px;
+      font-weight: bold;
+      color: #b12704;
+      padding-top: 15px;
+      margin-top: 15px;
+      border-top: 1px solid #aaa;
+    }
+    .place-order-btn {
+      background: #ffd814;
+      border: 1px solid #fcd200;
+      color: #111;
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Checkout</h1>
+    
+    <div class="order-items">
+      <h2>Review items and shipping</h2>
+      <div class="item">
+        <span>Wireless Bluetooth Headphones</span>
+        <span>$79.99</span>
+      </div>
+      <div class="item">
+        <span>USB-C Cable (3-Pack)</span>
+        <span>$12.99</span>
+      </div>
+      <div class="item">
+        <span>Phone Case</span>
+        <span>$15.99</span>
+      </div>
+    </div>
+
+    <div class="order-summary">
+      <h3>Order Summary</h3>
+      <div class="summary-line">
+        <span>Items:</span>
+        <span>$108.97</span>
+      </div>
+      <div class="summary-line">
+        <span>Shipping & handling:</span>
+        <span>$0.00</span>
+      </div>
+      <div class="summary-line">
+        <span>Total before tax:</span>
+        <span>$108.97</span>
+      </div>
+      <div class="summary-line">
+        <span>Estimated tax:</span>
+        <span>$9.17</span>
+      </div>
+      <div class="summary-line order-total">
+        <span>Order total:</span>
+        <span>$118.14</span>
+      </div>
+      <button class="place-order-btn">Place your order</button>
+    </div>
+  </div>
+
+  <script>
+    // Extension should detect Amazon and apply special promo
+    console.log('Demo checkout page loaded - Amazon');
+  </script>
+</body>
+</html>

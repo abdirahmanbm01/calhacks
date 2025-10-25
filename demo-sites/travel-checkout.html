@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:site_name" content="TravelBooking">
+  <title>Checkout - TravelBooking</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      background: #e3f2fd;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    h1 { color: #1976d2; }
+    .booking-details {
+      margin: 20px 0;
+      padding: 20px;
+      background: #f5f5f5;
+      border-radius: 4px;
+    }
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      margin: 10px 0;
+      padding: 10px 0;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    .price-breakdown {
+      margin-top: 20px;
+    }
+    .grand-total {
+      font-size: 26px;
+      font-weight: bold;
+      color: #1976d2;
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 3px solid #1976d2;
+    }
+    .book-btn {
+      background: #1976d2;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 4px;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>✈️ TravelBooking - Complete Your Reservation</h1>
+    
+    <div class="booking-details">
+      <h2>Booking Details</h2>
+      <div class="detail-row">
+        <span><strong>Flight:</strong> NYC to Paris (Round Trip)</span>
+      </div>
+      <div class="detail-row">
+        <span><strong>Departure:</strong> March 15, 2025</span>
+      </div>
+      <div class="detail-row">
+        <span><strong>Return:</strong> March 22, 2025</span>
+      </div>
+      <div class="detail-row">
+        <span><strong>Passengers:</strong> 2 Adults</span>
+      </div>
+
+      <div class="price-breakdown">
+        <h3>Price Breakdown</h3>
+        <div class="detail-row">
+          <span>Base Fare (2 passengers)</span>
+          <span>$1,248.00</span>
+        </div>
+        <div class="detail-row">
+          <span>Taxes & Fees</span>
+          <span>$186.50</span>
+        </div>
+        <div class="detail-row">
+          <span>Seat Selection</span>
+          <span>$80.00</span>
+        </div>
+        <div class="detail-row grand-total">
+          <span>Total Amount:</span>
+          <span class="cart-total">$1,514.50</span>
+        </div>
+      </div>
+    </div>
+
+    <button class="book-btn">Complete Booking</button>
+  </div>
+
+  <script>
+    // Extension should detect this as travel category
+    console.log('Demo checkout page loaded - Travel category');
+  </script>
+</body>
+</html>
